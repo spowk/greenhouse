@@ -1,6 +1,6 @@
 # Automated greenhouse
 
-A small greenhouse controller I built on two breadboards around an ESP32. It reads temperature, humidity, light and soil moisture, waters the plant when the soil is dry, and switches on a grow light when it gets dark. University project, second year.
+A small greenhouse controller I built on two breadboards around an ESP32. It reads temperature, humidity, light and soil moisture, waters the plant when the soil is dry, and switches on a grow light when it gets dark.
 
 ![The pump starts when the soil sensor leaves the water](images/pump-demo.gif)
 
