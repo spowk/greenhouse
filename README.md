@@ -2,9 +2,9 @@
 
 A small greenhouse controller I built on two breadboards around an ESP32. It reads temperature, humidity, light and soil moisture, waters the plant when the soil is dry, and switches on a grow light when it gets dark. University project, second year.
 
-![I cover the light sensor and the grow light turns on](images/light-demo.gif)
+![The pump starts when the soil sensor leaves the water](images/pump-demo.gif)
 
-I cover the light sensor with my hand and the grow light turns on. In [the second video](https://spowk.github.io/greenhouse-pump.mp4) I lift the soil sensor out of the water and the pump switches on.
+I lift the soil sensor out of the glass on the right. The system reads it as dry soil, so the pump starts in the glass on the left and the red light turns on. When the sensor goes back in the water, the pump stops. [Watch the full video](https://spowk.github.io/greenhouse-demo.mp4), or [see the sensor readings on screen](https://spowk.github.io/greenhouse-pump.mp4).
 
 ![Block diagram of the system](images/overview.png)
 
